@@ -12,9 +12,9 @@ EndProject
 Project("{911E67C6-3D85-4FCE-B560-20A9C3E3FF48}") = "VOCALOID6", "VOCALOID6\VOCALOID6.exe", "{ECF18F19-7EF3-4544-811F-DB2EEE5E9FE2}"
 	ProjectSection(DebuggerProjectSystem) = preProject
 		PortSupplier = 00000000-0000-0000-0000-000000000000
-		Executable = C:\Users\SeleDreams\Desktop\Betterloid\VOCALOID6\VOCALOID6.exe
+		Executable = C:\Users\SeleDreams\Desktop\BetterloidDev\Betterloid\VOCALOID6\VOCALOID6.exe
 		RemoteMachine = DESKTOP-9MM0H1E
-		StartingDirectory = C:\Users\SeleDreams\Desktop\Betterloid\VOCALOID6
+		StartingDirectory = C:\Users\SeleDreams\Desktop\BetterloidDev\Betterloid\VOCALOID6
 		Environment = Par défaut
 		LaunchingEngine = 2e36f1d4-b23c-435d-ab41-18e608940038
 		UseLegacyDebugEngines = No

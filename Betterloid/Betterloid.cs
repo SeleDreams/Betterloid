@@ -120,21 +120,6 @@ namespace Betterloid
                     }
                 }));
             };
-            /*if (VocaloidVersionInfo.ProductMajorPart == 6)
-            {
-                Window app = App.MainWindow.Object as Window;
-                if (app == null)
-                {
-                    MessageBoxDeliverer.GeneralError("The app is null!");
-                    return;
-                }
-                app.Activated += lambda;
-            }
-            else if (VocaloidVersionInfo.ProductMajorPart == 5)
-            {
-                App app = App.Shared;
-                app.Activated += lambda;
-            }*/
             Dispatcher.CurrentDispatcher.BeginInvoke(DispatcherPriority.ContextIdle, new Action(() =>
             {
                 if (started)
