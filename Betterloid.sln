@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.10.35122.118
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12201.205 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Betterloid", "Betterloid\Betterloid.csproj", "{47794B99-B314-46E2-9338-3E95C2A5042E}"
 EndProject
@@ -54,9 +54,9 @@ EndProject
 Project("{911E67C6-3D85-4FCE-B560-20A9C3E3FF48}") = "VOCALOID5", "VOCALOID5\VOCALOID5.exe", "{118A19D1-4042-4355-AC5B-83019F402478}"
 	ProjectSection(DebuggerProjectSystem) = preProject
 		PortSupplier = 00000000-0000-0000-0000-000000000000
-		Executable = C:\Users\SeleDreams\Desktop\Betterloid\VOCALOID5\VOCALOID5.exe
+		Executable = C:\Users\SeleDreams\Desktop\BetterloidDev\Betterloid\VOCALOID5\VOCALOID5.exe
 		RemoteMachine = DESKTOP-9MM0H1E
-		StartingDirectory = C:\Users\SeleDreams\Desktop\Betterloid\VOCALOID5
+		StartingDirectory = C:\Users\SeleDreams\Desktop\BetterloidDev\Betterloid\VOCALOID5
 		Environment = Par défaut
 		LaunchingEngine = fb0d4648-f776-4980-95f8-bb7f36ebc1ee
 		UseLegacyDebugEngines = No

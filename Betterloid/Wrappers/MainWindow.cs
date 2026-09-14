@@ -1,8 +1,6 @@
 ﻿using System;
 using System.Reflection;
 using System.Windows;
-using System.Windows;
-using System.Windows.Controls;
 namespace Betterloid.Wrappers
 {
     public class MainWindow : ObjectWrapper

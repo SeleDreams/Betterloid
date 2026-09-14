@@ -25,6 +25,7 @@ namespace Betterloid
         public static Assembly VocaloidAssembly => AppDomain.CurrentDomain.GetAssemblies().FirstOrDefault(a => a.FullName.Contains("VOCALOID"));
 
         public static string BasePath => Path.GetDirectoryName(VocaloidAssembly.Location);
+        public static string DataPath => Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + "\\Betterloid";
         public static FileVersionInfo VocaloidVersionInfo => FileVersionInfo.GetVersionInfo(VocaloidAssembly.Location);
 
         private static Betterloid _instance;
@@ -72,8 +73,14 @@ namespace Betterloid
             }
             return null;
         }
+
+
         public void Initialize()
         {
+            if (!Directory.Exists(DataPath))
+            {
+                Directory.CreateDirectory(DataPath);
+            }
             NewtonsoftJSON = AppDomain.CurrentDomain.GetAssemblies().FirstOrDefault(a => a.FullName.Contains("Newtonsoft.Json"));
             if (NewtonsoftJSON == null)
             {
