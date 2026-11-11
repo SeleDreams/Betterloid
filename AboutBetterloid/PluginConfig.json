@@ -4,6 +4,7 @@
   "PluginType": "Editor",
   "PluginAssemblyV5": "netframework4.6/AboutBetterloid.dll",
   "PluginAssemblyV6": "net8.0-windows/AboutBetterloid.dll",
+  "PluginAssemblyV7": "net10.0-windows/AboutBetterloid.dll",
   "PluginName": "About Betterloid",
   "PluginVersion": "1.0.0",
   "PluginNamespace": "AboutBetterloid",

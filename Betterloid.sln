@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.10.12201.205 stable
+VisualStudioVersion = 18.10.12201.205
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Betterloid", "Betterloid\Betterloid.csproj", "{47794B99-B314-46E2-9338-3E95C2A5042E}"
 EndProject
@@ -59,6 +59,20 @@ Project("{911E67C6-3D85-4FCE-B560-20A9C3E3FF48}") = "VOCALOID5", "VOCALOID5\VOCA
 		StartingDirectory = C:\Users\SeleDreams\Desktop\BetterloidDev\Betterloid\VOCALOID5
 		Environment = Par défaut
 		LaunchingEngine = fb0d4648-f776-4980-95f8-bb7f36ebc1ee
+		UseLegacyDebugEngines = No
+		LaunchSQLEngine = No
+		AttachLaunchAction = No
+		IORedirection = Auto
+	EndProjectSection
+EndProject
+Project("{911E67C6-3D85-4FCE-B560-20A9C3E3FF48}") = "VOCALOID7", "VOCALOID7\VOCALOID7.exe", "{17498ADD-E6C6-3735-50B0-48F6DC6AF92B}"
+	ProjectSection(DebuggerProjectSystem) = preProject
+		PortSupplier = 00000000-0000-0000-0000-000000000000
+		Executable = C:\Users\SeleDreams\Desktop\BetterloidDev\Betterloid\VOCALOID7\VOCALOID7.exe
+		RemoteMachine = DESKTOP-408OLCJ
+		StartingDirectory = C:\Users\SeleDreams\Desktop\BetterloidDev\Betterloid\VOCALOID7
+		Environment = Par défaut
+		LaunchingEngine = 00000000-0000-0000-0000-000000000000
 		UseLegacyDebugEngines = No
 		LaunchSQLEngine = No
 		AttachLaunchAction = No
@@ -135,6 +149,12 @@ Global
 		{118A19D1-4042-4355-AC5B-83019F402478}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{118A19D1-4042-4355-AC5B-83019F402478}.Release|x64.ActiveCfg = Release|Any CPU
 		{118A19D1-4042-4355-AC5B-83019F402478}.Release|x86.ActiveCfg = Release|Any CPU
+		{17498ADD-E6C6-3735-50B0-48F6DC6AF92B}.Debug|Any CPU.ActiveCfg = Release|x64
+		{17498ADD-E6C6-3735-50B0-48F6DC6AF92B}.Debug|x64.ActiveCfg = Release|x64
+		{17498ADD-E6C6-3735-50B0-48F6DC6AF92B}.Debug|x86.ActiveCfg = Release|x64
+		{17498ADD-E6C6-3735-50B0-48F6DC6AF92B}.Release|Any CPU.ActiveCfg = Release|x64
+		{17498ADD-E6C6-3735-50B0-48F6DC6AF92B}.Release|x64.ActiveCfg = Release|x64
+		{17498ADD-E6C6-3735-50B0-48F6DC6AF92B}.Release|x86.ActiveCfg = Release|x64
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

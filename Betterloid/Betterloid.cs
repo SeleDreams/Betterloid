@@ -12,7 +12,8 @@ namespace Betterloid
     public enum VocaloidVersions
     {
         VOCALOID5,
-        VOCALOID6
+        VOCALOID6,
+        VOCALOID7
     }
 
     public class Betterloid
@@ -184,6 +185,15 @@ namespace Betterloid
                         continue;
                     }
                     asm = Assembly.LoadFrom(directory + "/" + pluginConfig.PluginAssemblyV6);
+                }
+                else if (VocaloidVersionInfo.ProductMajorPart == 7)
+                {
+                    if (string.IsNullOrEmpty(pluginConfig.PluginAssemblyV7))
+                    {
+                        MessageBoxDeliverer.GeneralError($"The plugin {pluginConfig.PluginName} does not appear to support VOCALOID7. This plugin will not run.");
+                        continue;
+                    }
+                    asm = Assembly.LoadFrom(directory + "/" + pluginConfig.PluginAssemblyV7);
                 }
                 else
                 {
